@@ -1,0 +1,100 @@
+Total pages: 5
+=== PAGE 1 ===
+DOCUMENTO OFICIAL DE MARCA
+MANUAL DE IDENTIDAD VISUAL
+Guía de Normas Gráficas y Aplicaciones Corporativas
+EMPRESA: SECTOR: VERSIÓN: 1.0
+TecniSport C.A. Fabricación de Artículos Deportivos VENEZUELA
+RIF: J-31200447-9 y Premiaciones
+=== PAGE 2 ===
+1. FUNDAMENTOS & SIMBOLOGÍA
+TECNISPORT C.A.
+1.1. Esencia de la Marca
+TecniSport C.A. es una empresa venezolana de vanguardia especializada en el diseño, desarrollo y fabricación de
+equipamiento deportivo de alto desempeño (balones de fútbol, baloncesto, voleibol, fútbol de salón, aros, tableros,
+cuadriláteros de boxeo y uniformes técnicos), así como en la producción integral de premiaciones de élite (trofeos,
+medallas troqueladas y placas conmemorativas).
+Nuestra identidad visual combina dinamismo, solidez industrial y orgullo nacional, proyectando una marca capaz de
+vencer obstáculos, innovar y liderar el mercado deportivo y de premiaciones.
+1.2. Arquitectura Simbólica del Logotipo
+🦅 La Guacamaya en Pleno Vuelo 🏆 Laureles de la Victoria
+Ícono emblemático de la fauna venezolana. Sus alas Símbolo universal del triunfo, el honor y la consagración.
+extendidas simbolizan elevación, alcance global, Vincula directamente la línea de medallas, placas y trofeos
+dinamismo, valentía ante las adversidades y la pasión que entrega la empresa en eventos deportivos.
+enérgica del deportista.
+⚡ Trazos Dinámicos & Vectoriales
+🛡️ El Blasón / Escudo Geométrico
+Líneas fluidas y aerodinámicas que transmiten velocidad,
+Representa resistencia, respaldo técnico, rigurosidad en los ingeniería textil y precisión técnica contemporánea.
+procesos de fabricación y protección estructural en cada
+implemento producido.
+1.3. Anatomía del Imagotipo Principal
+Composición Oficial: Isotipo (Guacamaya + Escudo + Laureles) + Bloque Tipográfico Vertical
+2. COLOR & TIPOGRAFÍA
+NORMATIVA GRÁFICA
+2.1. Paleta Cromática Institucional
+Los colores seleccionados reflejan la vitalidad del trópico venezolano combinada con la sobriedad técnica del
+deporte profesional y el brillo de la premiación.
+TecniSport C.A. · Manual de Identidad Visual · RIF: J-31200447-9 2
+=== PAGE 3 ===
+Azul Cobalto Real Oro Solar / Triunfo Rojo Fuego Coral
+HEX: #1B4965 HEX: #FFB703 HEX: #E76F51
+RGB: 27, 73, 101 RGB: 255, 183, 3 RGB: 231, 111, 81
+CMYK: 90, 60, 30, 20 CMYK: 0, 30, 100, 0 CMYK: 5, 70, 75, 0
+Uso: Primario institucional, escudo y Uso: Pecho, laureles y destellos de Uso: Plumaje central y botones de
+plumaje externo. premiación. acción (CTA).
+Azul Caribe / Cian Gris Carbón Técnico Blanco Puro
+HEX: #0077B6 HEX: #2B2D42 HEX: #FFFFFF
+RGB: 0, 119, 182 RGB: 43, 45, 66 RGB: 255, 255, 255
+CMYK: 85, 45, 0, 0 CMYK: 70, 60, 50, 40 CMYK: 0, 0, 0, 0
+Uso: Degradados en alas y acentos Uso: Tipografía principal, RIF y Uso: Fondos de contraste y áreas de luz.
+digitales. subtítulos.
+2.2. Sistema Tipográfico Corporativo
+Tipografía Primaria (Logotipo y Títulos) Tipografía Secundaria (Subtítulos y Textos)
+MONTSERRAT BLACK / BOLD INTER / MONTSERRAT MEDIUM
+Uso: Nombre de la marca "TECNISPORT C.A.", títulos Uso: Subtítulo "EQUIPAMIENTO Y PREMIACIONES
+principales en catálogos, cabeceras web (H1/H2) y DEPORTIVAS", RIF, fichas técnicas de balones/trofeos,
+rotulaciones en instalaciones deportivas. contratos y cuerpo de texto en plataforma web.
+3. NORMAS DE CONSTRUCCIÓN & USO
+MÉTRICAS & TAMAÑOS
+3.1. Área de Reserva (Espacio de Seguridad)
+Para garantizar el impacto visual y la legibilidad de la marca, se debe respetar un perímetro libre de elementos
+gráficos, textos o bordes ajenos. Este margen mínimo se define como la altura modular "X" (equivalente a la altura
+de la letra 'T' del logotipo).
+3.2. Tamaños Mínimos de Reproducción
+Formato / Medio Logotipo Completo Solo Isotipo (Ícono) Técnica Recomendada
+Digital / Web / Móvil Ancho mín: 160 px Alto mín: 24 px (Favicon/App) SVG vector / PNG 24-bit
+Papelería Comercial Ancho mín: 35 mm Alto mín: 15 mm Offset / Digital 300 DPI
+Textil (Franelas / Shorts) Ancho mín: 65 mm Alto mín: 30 mm Bordado / DTF / Sublimación
+Balones y Material Inflable Ancho mín: 40 mm Alto mín: 25 mm Serigrafía vulcanizada
+Medallas y Placas de Metal Ancho mín: 25 mm Alto mín: 18 mm Grabado láser / Troquelado
+TecniSport C.A. · Manual de Identidad Visual · RIF: J-31200447-9 3
+=== PAGE 4 ===
+3.3. Versiones Oficiales del Sistema de Marca
+1. Versión Principal (Vertical) 3. Versión Horizontal (Banner / Web)
+Aplicación preferente en fachadas, portadas de catálogos, Isotipo a la izquierda con el nombre a la derecha. Ideal para
+pendones, tarjetas de presentación y parte frontal de barras de navegación web, encabezados de correos y
+empaques. cintillos publicitarios.
+2. Versión Monocromática / B&N 4. Isotipo / Submarca Reducida
+Utilizada en documentos fiscales, facturación, sellos El escudo con la guacamaya para avatares de redes
+húmedos, grabados metálicos en trofeos y fondos de 1 sola sociales, botones de aplicaciones móviles y marquillas en
+tinta. mangas textiles.
+4. APLICACIONES & RESTRICCIONES
+GUÍA DE PRODUCCIÓN
+4.1. Visualización en Aplicaciones Reales
+Aplicación armónica en indumentaria deportiva (franelas), papelería ejecutiva, empaque ecológico/bolsas y plataforma e-commerce.
+4.2. Usos Incorrectos (Prohibiciones Estrictas)
+• ❌ Deformación: No distorsionar ni estirar las • ❌ Fuentes Tipográficas: No reemplazar la
+proporciones horizontales o verticales del logo. tipografía institucional por fuentes manuscritas o con
+• ❌ Alteración Cromática: No sustituir los colores remates (serif).
+corporativos por tonos fosforescentes o no • ❌ Fondos Complejos: No colocar el logo a color
+autorizados. sobre fondos texturizados o de bajo contraste.
+• ❌ Reubicación de Componentes: No alterar la • ❌ Efectos Inadecuados: No aplicar sombras
+posición de los laureles, el escudo o la guacamaya. paralelas exageradas, biselados 3D toscos o
+degradados ajenos.
+TecniSport C.A. · Manual de Identidad Visual · RIF: J-31200447-9 4
+=== PAGE 5 ===
+Contacto y Gestión de Marca
+TecniSport C.A. · RIF: J-31200447-9 · Departamento de Diseño, Mercadeo y Desarrollo Deportivo.
+Fabricantes de Equipamiento Deportivo de Alta Resistencia y Premiaciones de Excelencia.
+TecniSport C.A. · Manual de Identidad Visual · RIF: J-31200447-9 5
